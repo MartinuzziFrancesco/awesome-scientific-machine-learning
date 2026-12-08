@@ -86,6 +86,7 @@ Julia has an entire organization called [Scientific Machine Learning (Sciml)](ht
 - torchdyn [`code`](https://github.com/DiffEqML/torchdyn) [`docs`](https://torchdyn.readthedocs.io/en/latest/) <br> Library for neural differential equations and implicit models.
 - NeuroMANCER [`code`](https://github.com/pnnl/neuromancer) [`docs`](https://pnnl.github.io/neuromancer/) <br> Neural Modules with Adaptive Nonlinear Constraints and Efficient Regularizations.
 - IDRLnet [`code`](https://github.com/idrl-lab/idrlnet) [`docs`](https://idrlnet.readthedocs.io/en/latest/) <br> Machine learning library that solves both forward and inverse differential equations via physics-informed neural networks (PINN).
+- fno-thermal-design [`code`](https://github.com/dgh19981102-max/fno-thermal-design) [`docs`](https://dgh19981102-max.github.io/fno-thermal-design/) <br> PyTorch benchmark comparing FNO, U-Net, and DeepONet surrogates for 2D steady heat conduction against a verified finite-volume solver and an adjoint layout-optimisation baseline.
 
 <a name="software-python-jax"></a>
 #### [Jax](https://jax.readthedocs.io/en/latest/) based
