@@ -42,6 +42,7 @@ A curated list of awesome Scientific Machine Learning (SciML) papers, resources 
 - Learning long-term dependencies in irregularly-sampled time series [`arxiv`](https://arxiv.org/abs/2006.04418) [`code`](https://github.com/mlech26l/ode-lstms) <br> Lechner, Mathias, and Ramin Hasani <br> _arXiv preprint arXiv:2006.04418 (2020)._
 - Neural controlled differential equations for irregular time series [`pub`](https://proceedings.neurips.cc/paper/2020/hash/4a5876b450b45371f6cfe5047ac8cd45-Abstract.html) [`arxiv`](https://arxiv.org/abs/2005.08926) [`code`](https://github.com/patrick-kidger/NeuralCDE) <br> Kidger, Patrick, James Morrill, James Foster, and Terry Lyons <br> _Advances in Neural Information Processing Systems 33 (2020): 6696-6707._
 - Neural stochastic differential equations: Deep latent gaussian models in the diffusion limit [`arxiv`](https://arxiv.org/abs/1905.09883) <br> Tzen, Belinda, and Maxim Raginsky <br> arXiv preprint arXiv:1905.09883 (2019).
+- Continuous-Time Latent Dynamics for Long-Horizon Chaotic Forecasting under Irregular Sampling [`pub`](https://doi.org/10.5281/zenodo.23772387) [`code`](https://github.com/seek-k-nowledge/SynechismCore) <br> Harris IV, Paul Edward <br> _SynechismCore Technical Report v1.1.0, Zenodo (2026). Preprint, not peer reviewed._
 
 <a name="papers-physics-informed-nns"></a>
 ### Physics Informed NNs
