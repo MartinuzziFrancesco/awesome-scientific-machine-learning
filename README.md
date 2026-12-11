@@ -10,6 +10,7 @@ A curated list of awesome Scientific Machine Learning (SciML) papers, resources 
 - [Software](#software)
   - [Julia](#software-julia)
   - [Python](#software-python)
+  - [V](#software-v)
     - [Pytorch based](#software-python-pytorch)
     - [Jax based](#software-python-jax)
     - [Tensorflow based](#software-python-tensorflow)
@@ -101,6 +102,10 @@ Julia has an entire organization called [Scientific Machine Learning (Sciml)](ht
 #### Other
 - pysindy [`code`](https://github.com/dynamicslab/pysindy) [`docs`](https://pysindy.readthedocs.io/en/latest/) <br> Sparse Identification of Nonlinear Dynamical systems (SINDy).
 - DeepXDE [`code`](https://github.com/lululxvi/deepxde) [`docs`](https://deepxde.readthedocs.io/en/latest/) <br> Multi-platform (Pytorch, Jax, Tensorflow) library for scientific machine learning and physics-informed learning.
+
+<a name="software-v"></a>
+### V
+- VSciML [`code`](https://github.com/vlang-science/vsciml) [`docs`](https://vlang-science.github.io/vsciml/) <br> Scientific machine learning in pure V: 1D physics-informed neural networks, neural ODEs, neural operators (FNO1d/DeepONet), SINDy system identification, and uncertainty quantification.
 
 <a name="books"></a>
 ## Books
