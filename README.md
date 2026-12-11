@@ -101,6 +101,7 @@ Julia has an entire organization called [Scientific Machine Learning (Sciml)](ht
 #### Other
 - pysindy [`code`](https://github.com/dynamicslab/pysindy) [`docs`](https://pysindy.readthedocs.io/en/latest/) <br> Sparse Identification of Nonlinear Dynamical systems (SINDy).
 - DeepXDE [`code`](https://github.com/lululxvi/deepxde) [`docs`](https://deepxde.readthedocs.io/en/latest/) <br> Multi-platform (Pytorch, Jax, Tensorflow) library for scientific machine learning and physics-informed learning.
+- Tunnel-Taught [`code`](https://github.com/zuhalsicim/tunnel-taught) [`docs`](https://zuhalsicimkaradavut.com/tunnel-taught/) <br> Open-source 2D/3D TRT lattice Boltzmann fluid solver on NVIDIA Warp (with a live WebGPU browser twin) used as a verifiable physics reward and aerodynamic design benchmark across 42 AI models.
 
 <a name="books"></a>
 ## Books
