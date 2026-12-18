@@ -101,6 +101,7 @@ Julia has an entire organization called [Scientific Machine Learning (Sciml)](ht
 #### Other
 - pysindy [`code`](https://github.com/dynamicslab/pysindy) [`docs`](https://pysindy.readthedocs.io/en/latest/) <br> Sparse Identification of Nonlinear Dynamical systems (SINDy).
 - DeepXDE [`code`](https://github.com/lululxvi/deepxde) [`docs`](https://deepxde.readthedocs.io/en/latest/) <br> Multi-platform (Pytorch, Jax, Tensorflow) library for scientific machine learning and physics-informed learning.
+- SolveTide [`code`](https://github.com/nazeeh111/SolveTide) [`docs`](https://github.com/nazeeh111/SolveTide#readme) <br> Differentiable CPU runtime for sparse heat and linear-elasticity PDE solves with implicit gradients and residual verification.
 
 <a name="books"></a>
 ## Books
