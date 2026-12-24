@@ -87,6 +87,8 @@ Julia has an entire organization called [Scientific Machine Learning (Sciml)](ht
 - NeuroMANCER [`code`](https://github.com/pnnl/neuromancer) [`docs`](https://pnnl.github.io/neuromancer/) <br> Neural Modules with Adaptive Nonlinear Constraints and Efficient Regularizations.
 - IDRLnet [`code`](https://github.com/idrl-lab/idrlnet) [`docs`](https://idrlnet.readthedocs.io/en/latest/) <br> Machine learning library that solves both forward and inverse differential equations via physics-informed neural networks (PINN).
 
+- Orthog-PhysGuard LLM [`code`](https://github.com/AReCoS-LLC/orthogAndphysGuardLLM) [`docs`](https://arecos-llc.github.io/orthogAndphysGuardLLM/) <br> C++17 and PyTorch library providing exact 7D SI dimensional-analysis verification, recursive Clifford Cl(N,0) orthogonal subspaces, and SO(K) Cayley rotor modules to eliminate physical hallucinations in scientific LLMs.
+
 <a name="software-python-jax"></a>
 #### [Jax](https://jax.readthedocs.io/en/latest/) based
 - diffrax [`code`](https://github.com/patrick-kidger/diffrax) [`docs`](https://docs.kidger.site/diffrax/) <br> Differential equations solvers.
